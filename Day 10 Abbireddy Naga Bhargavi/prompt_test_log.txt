@@ -1,0 +1,24 @@
+Test Case 1
+Ticket: I was charged twice for my subscription.
+Category: Billing
+----------------------------------------
+
+Test Case 2
+Ticket: My application is showing an error.
+Category: Technical Support
+----------------------------------------
+
+Test Case 3
+Ticket: I cannot log in to my account.
+Category: Account Access
+----------------------------------------
+
+Test Case 4
+Ticket: I want to know about your services.
+Category: General Inquiry
+----------------------------------------
+
+Test Case 5
+Ticket: My payment was deducted but the order was not confirmed.
+Category: Billing
+----------------------------------------

@@ -1,0 +1,21 @@
+ticket,category
+"I was charged twice for my subscription",Billing
+"My payment was deducted but order failed",Billing
+"I need a refund for my purchase",Billing
+"My invoice contains an incorrect amount",Billing
+"Please update my billing details",Billing
+"My application keeps crashing",Technical Support
+"The website shows an error message",Technical Support
+"I cannot upload my document",Technical Support
+"The app is running very slowly",Technical Support
+"My software is not working properly",Technical Support
+"I forgot my account password",Account Access
+"I cannot log in to my account",Account Access
+"My account has been locked",Account Access
+"I need to reset my password",Account Access
+"I cannot access my profile",Account Access
+"What services do you provide",General Inquiry
+"Where can I find your office",General Inquiry
+"Please share your business timings",General Inquiry
+"I need information about your company",General Inquiry
+"How can I contact customer support",General Inquiry
